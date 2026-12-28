@@ -441,3 +441,5 @@ def main(argv=None):
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Planner version: 0.1.0 (2026-12-28)
