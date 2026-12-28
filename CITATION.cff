@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this plan or planner, please cite it as below."
+title: "MuseAi-Instagram-Home-Feed-Follows"
+version: 0.1.0
+date-released: 2026-12-28
+authors:
+  - name: "Git-FED"
+license: MIT
+repository-code: "https://github.com/MuseAiBot/MuseAi-Instagram-Home-Feed-Follows"
+abstract: >-
+  Plan, pacing math, safety and stop rules, and receipt format for
+  following people from the @git_fed Instagram home feed in small
+  daily batches with checkpoints.
+keywords:
+  - instagram
+  - follow plan
+  - pacing
+  - receipts
